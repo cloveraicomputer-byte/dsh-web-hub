@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "网页管理",
+    "description": "在 DSH 侧栏加一个网页入口面板：聚合各厂家网页版（Kimi、DeepSeek、GLM、Qwen、豆包等），点击标签在系统浏览器中打开，支持自定义添加/删除。",
+    "detail": "docs/DETAIL.md"
+  }
+}

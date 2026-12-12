@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Web Hub",
+    "description": "Adds a web hub panel to the DSH sidebar: aggregates web portals of Kimi, DeepSeek, GLM, Qwen, Doubao and more, opens them in the system browser on click, with support for adding/removing custom pages.",
+    "detail": "docs/DETAIL.md"
+  }
+}
