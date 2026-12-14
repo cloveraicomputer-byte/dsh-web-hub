@@ -1,6 +1,0 @@
-url: https://github.com/cloveraicomputer-byte/dsh-web-hub
-name: cloveraicomputer-byte/dsh-web-hub
-category: browser
-description:
-  en: Adds a sidebar panel that aggregates web versions of AI providers (Kimi, GLM, Qwen, DeepSeek, Doubao) and opens them in the system browser, with support for custom links.
-  zh: 在 DSH 侧栏添加网页入口面板，聚合 Kimi、GLM、Qwen、DeepSeek、豆包等网页版，点击在系统浏览器打开，支持自定义添加/删除网址。
