@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-hub",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "在 DSH 侧栏加一个网页管理面板：聚合各厂家网页版（Kimi、GLM、Qwen、DeepSeek、豆包等），点击标签在系统浏览器中打开，支持自定义添加/删除。",
@@ -41,10 +41,10 @@
   },
   "engines": {
     "node": ">=22.12",
-    "dsh": ">=0.1.7-alpha.1 <0.3.0-0"
+    "dsh": ">=0.1.7-alpha.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh": ">=0.1.7-alpha.1 <0.3.0-0"
+    "@deepseek-ai/dsh": ">=0.1.7-alpha.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh": {
